@@ -28,7 +28,7 @@ All generated files, rules, and components were reviewed and tested manually bef
 
 - Built the production bundle with `npm run build` to verify imports, routing setup, and Tailwind compilation.
 - Checked client-side form validation by testing non-`ac.bd` emails (such as `@gmail.com`), short passwords, and mismatched password confirmation.
-- Verified route behavior across `/`, `/login`, `/register`, `/dashboard`, `/notes`, and unknown paths (`*`) both before and after deployment.
+- Verified route behavior on the live Vercel deployment (`https://campus-workspace-mp5-mp6.vercel.app`) across `/`, `/login`, `/register`, `/dashboard`, `/notes`, and unknown paths (`*`), including direct loads and page refreshes.
 
 ## 5. Error Investigated and Fixed
 

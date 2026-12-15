@@ -4,8 +4,8 @@ Campus Workspace is a React Single Page Application built for Software Developme
 
 ## Live Links
 
-- **GitHub Repository:** To be updated after pushing
-- **Live Deployed App:** To be updated after deployment
+- **GitHub Repository:** https://github.com/ifthkearrahat-spec/campus-workspace-mp5-mp6
+- **Live Deployed App:** https://campus-workspace-mp5-mp6.vercel.app
 
 ## Features
 
